@@ -1,0 +1,21 @@
+"""Third set: written after the vocabulary fixes that the held-out set prompted, and run once."""
+QUESTIONS = [
+    ("How many weekly hours is a standard week?", "2.1", [r"Friday, (\d+) hours a week"]),
+    ("I forgot to punch attendance. How long do I have to fix it myself?", "2.2", [r"yourself within (\d+) days"]),
+    ("Who has to sign off leave without pay beyond the limit?", "4.8", [r"approval from the (head of HR)"]),
+    ("How many weeks can I work fully remotely if there is a family emergency?", "5.2", [r"up to (\d+) weeks in a calendar"]),
+    ("What is the international per diem?", "6.3", [r"is (\d+) US dollars"]),
+    ("Which class can I travel by train?", "6.4", [r"Trains: (AC \d-tier)"]),
+    ("Within how many days of joining must I finish compulsory training?", "18.2", [r"Within (\d+) days of joining"]),
+    ("How soon can I apply for another role inside the company?", "18.3", [r"After (\d+) months in your current"]),
+    ("I lost my ID card. What does a new one cost?", "19.1", [r"replacement card costs ₹([\d,]+)"]),
+    ("When is salary paid each month?", "17.1", [r"paid on the (last working day)"]),
+    ("How long does HR take to issue a salary certificate?", "23.3", [r"within (\d+) working days and"]),
+    ("If I leave soon after joining, do I return the joining bonus?", "22.4", [r"within (\d+) months of joining"]),
+    ("Does the company offer free breakfast?", None, []),
+    ("Is there a work from home allowance for electricity?", None, []),
+    ("Can my spouse get a job through a transfer request?", None, []),
+    ("What is the retirement age?", None, []),
+    ("Do you give menstrual leave?", None, []),
+    ("How much is the relocation allowance when I shift cities?", None, []),
+]
