@@ -144,4 +144,4 @@ set). That is why the model is used first when there is one. See RESEARCH.md.
 
 ### How I used AI
 
- I set the project up on Windows, ran the tests and scored it with llama3.2 on my own handbook.
+ I set the project up on Windows, ran the tests and scored it with ollama 3.2 on my own handbook.
